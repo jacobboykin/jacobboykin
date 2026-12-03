@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="https://tenor.com/bdQpf.gif" alt="coding gif" />
+<img src="./coding.gif" alt="coding gif" />
 
 </div>
